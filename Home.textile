@@ -1,0 +1,192 @@
+
+***
+![alt](url)Shopping shop
+````
+https://youtu.be/Ui7U5KLw6cc?si=x6hzY8WVA-0jHEe-
+### 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Store</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f7f7f7;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .hero {
+      background: url('https://source.unsplash.com/1400x500/?fashion,store') no-repeat center/cover;
+      padding: 80px 20px;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    .section {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section h2 {
+      font-size: 28px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h4 {
+      padding: 10px 0 5px;
+      font-size: 16px;
+    }
+
+    .card p {
+      padding-bottom: 10px;
+      color: green;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      nav {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Shopping Store</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Categories</a>
+      <a href="#">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to Shopping Store</h2>
+    <p>Fashion, Footwear & Jewellery — All in One Place!</p>
+  </section>
+
+  <section class="section">
+    <h2>Top Products</h2>
+    <div class="products">
+
+      <!-- ✅ 100 Products Structure Start -->
+      <!-- Repeat this .card block for each product -->
+      <!-- Replace IMG URL, Product Name and Price -->
+      <div class="card">
+        <img src="https://source.unsplash.com/300x200/?shirt" alt="Shirt">
+        <h4>Stylish Shirt</h4>
+        <p>Rs. 999</p>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/300x200/?shoes" alt="Shoes">
+        <h4>Comfort Shoes</h4>
+        <p>Rs. 1299</p>
+      </div>
+
+      <div class="card">
+        <img src="https://source.unsplash.com/300x200/?jewellery" alt="Jewellery">
+        <h4>Gold Earrings</h4>
+        <p>Rs. 899</p>
+      </div>
+
+      <!-- 👇 Aise 100 items tak repeat karen -->
+      <!-- Just copy this block and change image + name + price -->
+      <!-- Example Product #4 -->
+      <div class="card">
+        <img src="https://source.unsplash.com/300x200/?watch" alt="Watch">
+        <h4>Luxury Watch</h4>
+        <p>Rs. 1599</p>
+      </div>
+
+      <!-- Copy-Paste & Customize till 100 products -->
+
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Shopping Store. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
